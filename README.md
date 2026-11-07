@@ -86,6 +86,8 @@
 |---|---|
 | Day 49 · L1、L2 正则化案例源码 | [查看代码](days/day-049-l1-l2-weight-decay) |
 | Phase 1 Gate · Softmax、Cross-Entropy 与数值梯度检查 | [查看代码](gates/phase-01-softmax-gradient-check) |
+| Phase 2 Gate · NumPy 两层 MLP 与完整训练闭环 | [查看练习](gates/phase-02-numpy-mlp) |
+| Phase 3 Gate · 字符级 RNN、LSTM 与长序列对照实验 | [查看练习](gates/phase-03-char-rnn) |
 
 ## 怎样运行
 

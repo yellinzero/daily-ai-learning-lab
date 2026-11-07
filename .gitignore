@@ -1,6 +1,15 @@
 .venv/
 __pycache__/
 *.py[cod]
+.DS_Store
 
 # 运行 Day 49 示例后生成的图片
 days/day-049-l1-l2-weight-decay/*.png
+
+# Phase 3 下载语料与真实运行产物；保留空的结果目录。
+gates/phase-03-char-rnn/data/input.txt
+gates/phase-03-char-rnn/results/*
+!gates/phase-03-char-rnn/results/.gitkeep
+
+# Phase 3 本地实验配置；默认示例保存在 config_example.py。
+/gates/phase-03-char-rnn/config.py
