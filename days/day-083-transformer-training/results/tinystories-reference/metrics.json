@@ -1,0 +1,352 @@
+{
+  "dataset": "TinyStories short-story subset",
+  "config": {
+    "vocab_size": 4096,
+    "context": 128,
+    "d_model": 128,
+    "n_heads": 4,
+    "n_layers": 3,
+    "d_ff": 512
+  },
+  "parameter_count": 1135744,
+  "data": {
+    "source": {
+      "dataset": "roneneldan/TinyStories",
+      "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+      "train_url": "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/f54c09fd23315a6f9c86f9dc80f725de7d8f9c64/TinyStories-train.txt",
+      "heldout_url": "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/f54c09fd23315a6f9c86f9dc80f725de7d8f9c64/TinyStories-valid.txt",
+      "files": {
+        "train.jsonl": {
+          "stories": 50000,
+          "bytes": 26492250,
+          "sha256": "1ee36e21008d42a5cec9e92fc6e07289aad4c99392929f843f2a13a35774acd8"
+        },
+        "validation.jsonl": {
+          "stories": 500,
+          "bytes": 262213,
+          "sha256": "7c896da96f95be486200e7403a1ee8115e3011ab6d0500a42d0a959319a7e21f"
+        },
+        "test.jsonl": {
+          "stories": 500,
+          "bytes": 264975,
+          "sha256": "9208799867136f80c6fca99b37c0d864dc097ea8afb7ab56ee35b3419d5106c0"
+        }
+      },
+      "scanned_train_rows": 763582,
+      "scanned_heldout_rows": 14115,
+      "selection": "源文件顺序；规范化正文去重；完整故事正文 20–127 个 Token；不截断故事",
+      "split_rule": "官方 train 取训练；官方 valid 取验证和测试，三组正文去重互斥",
+      "text_token_min": 20,
+      "text_token_max": 127
+    },
+    "splits": {
+      "train": {
+        "stories": 50000,
+        "body_tokens": 5605862,
+        "targets": 5655862,
+        "unk_fraction": 0.006211711954379184
+      },
+      "validation": {
+        "stories": 500,
+        "body_tokens": 55733,
+        "targets": 56233,
+        "unk_fraction": 0.006423483394039438
+      },
+      "test": {
+        "stories": 500,
+        "body_tokens": 56266,
+        "targets": 56766,
+        "unk_fraction": 0.005331816727686347
+      }
+    },
+    "vocab_size": 4096,
+    "example": "Once upon a time, there was a boy named Tim. He liked to wear a big, dark hat. The hat was his favorite thing to wear. Tim wore the hat everywhere he went.\nOne day, Tim found a pencil on the ground. The pencil was small and yellow. Tim liked the pencil a lot. He put the pencil in his hat and took it with him.\nTim drew pictures with the pencil. He drew a sun, a tree, and a cat. Tim was very happy with his new pencil. He wore his dark hat and drew pictures every day."
+  },
+  "environment": {
+    "torch": "2.15.0",
+    "python": "3.12.9",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "device": "cpu"
+  },
+  "training": {
+    "steps": 6000,
+    "batch_size": 16,
+    "seed": 83,
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0,
+    "evaluation_interval": 500,
+    "seconds": 324.41550933301914,
+    "best_step": 6000,
+    "tokens_seen": 10858777,
+    "ignored_padding_targets": 1371671,
+    "gradient_norm_mean": 1.060224379281203,
+    "gradient_norm_max": 54.8714599609375
+  },
+  "history": [
+    {
+      "step": 0,
+      "train": {
+        "loss": 8.349610445865602,
+        "perplexity": 4228.533179661476,
+        "accuracy": 0.0004112123912000548,
+        "targets": 14591,
+        "stories": 128
+      },
+      "validation": {
+        "loss": 8.349915001221202,
+        "perplexity": 4229.821198214191,
+        "accuracy": 0.0004801451105222912,
+        "targets": 56233,
+        "stories": 500
+      }
+    },
+    {
+      "step": 500,
+      "train": {
+        "loss": 3.45314558069829,
+        "perplexity": 31.59963534143545,
+        "accuracy": 0.3435679528476458,
+        "targets": 14591,
+        "stories": 128
+      },
+      "validation": {
+        "loss": 3.2946891136821352,
+        "perplexity": 26.969028464526637,
+        "accuracy": 0.36807568509594013,
+        "targets": 56233,
+        "stories": 500
+      }
+    },
+    {
+      "step": 1000,
+      "train": {
+        "loss": 3.07094484613803,
+        "perplexity": 21.56226607717674,
+        "accuracy": 0.38475772736618463,
+        "targets": 14591,
+        "stories": 128
+      },
+      "validation": {
+        "loss": 2.9092030691324213,
+        "perplexity": 18.342175295252204,
+        "accuracy": 0.41194672167588425,
+        "targets": 56233,
+        "stories": 500
+      }
+    },
+    {
+      "step": 1500,
+      "train": {
+        "loss": 2.8556743561956,
+        "perplexity": 17.38615771848769,
+        "accuracy": 0.4053868823247207,
+        "targets": 14591,
+        "stories": 128
+      },
+      "validation": {
+        "loss": 2.694739996247477,
+        "perplexity": 14.801669763251434,
+        "accuracy": 0.4356694467661338,
+        "targets": 56233,
+        "stories": 500
+      }
+    },
+    {
+      "step": 2000,
+      "train": {
+        "loss": 2.7422947873475088,
+        "perplexity": 15.522565242610916,
+        "accuracy": 0.4166952230827222,
+        "targets": 14591,
+        "stories": 128
+      },
+      "validation": {
+        "loss": 2.5721347825051017,
+        "perplexity": 13.093746927979964,
+        "accuracy": 0.44633933811107357,
+        "targets": 56233,
+        "stories": 500
+      }
+    },
+    {
+      "step": 2500,
+      "train": {
+        "loss": 2.625089919246025,
+        "perplexity": 13.805815538779518,
+        "accuracy": 0.4334178603248578,
+        "targets": 14591,
+        "stories": 128
+      },
+      "validation": {
+        "loss": 2.4806981031697912,
+        "perplexity": 11.949603562843624,
+        "accuracy": 0.46200629523589354,
+        "targets": 56233,
+        "stories": 500
+      }
+    },
+    {
+      "step": 3000,
+      "train": {
+        "loss": 2.55551760489664,
+        "perplexity": 12.877963629754547,
+        "accuracy": 0.4439037763004592,
+        "targets": 14591,
+        "stories": 128
+      },
+      "validation": {
+        "loss": 2.414912878531067,
+        "perplexity": 11.188795530786921,
+        "accuracy": 0.4702398947237387,
+        "targets": 56233,
+        "stories": 500
+      }
+    },
+    {
+      "step": 3500,
+      "train": {
+        "loss": 2.4995906950881537,
+        "perplexity": 12.177508626417325,
+        "accuracy": 0.44582276745939275,
+        "targets": 14591,
+        "stories": 128
+      },
+      "validation": {
+        "loss": 2.362668917587107,
+        "perplexity": 10.61925558292406,
+        "accuracy": 0.47625060018138815,
+        "targets": 56233,
+        "stories": 500
+      }
+    },
+    {
+      "step": 4000,
+      "train": {
+        "loss": 2.468570780602126,
+        "perplexity": 11.805562050192709,
+        "accuracy": 0.45370433829072715,
+        "targets": 14591,
+        "stories": 128
+      },
+      "validation": {
+        "loss": 2.3310895591500986,
+        "perplexity": 10.289146061174584,
+        "accuracy": 0.47952270019383636,
+        "targets": 56233,
+        "stories": 500
+      }
+    },
+    {
+      "step": 4500,
+      "train": {
+        "loss": 2.438217546882496,
+        "perplexity": 11.452608800454842,
+        "accuracy": 0.4559660064423275,
+        "targets": 14591,
+        "stories": 128
+      },
+      "validation": {
+        "loss": 2.2976526590709914,
+        "perplexity": 9.950797105536674,
+        "accuracy": 0.484253018690093,
+        "targets": 56233,
+        "stories": 500
+      }
+    },
+    {
+      "step": 5000,
+      "train": {
+        "loss": 2.4002658189605324,
+        "perplexity": 11.026106939410656,
+        "accuracy": 0.46446439586046195,
+        "targets": 14591,
+        "stories": 128
+      },
+      "validation": {
+        "loss": 2.2710086040413047,
+        "perplexity": 9.689168421847626,
+        "accuracy": 0.4882186616399623,
+        "targets": 56233,
+        "stories": 500
+      }
+    },
+    {
+      "step": 5500,
+      "train": {
+        "loss": 2.3616977242231942,
+        "perplexity": 10.608947238880145,
+        "accuracy": 0.46850798437392915,
+        "targets": 14591,
+        "stories": 128
+      },
+      "validation": {
+        "loss": 2.253435283010532,
+        "perplexity": 9.520384941435445,
+        "accuracy": 0.4899969768641189,
+        "targets": 56233,
+        "stories": 500
+      }
+    },
+    {
+      "step": 6000,
+      "train": {
+        "loss": 2.342433755584564,
+        "perplexity": 10.406532725043107,
+        "accuracy": 0.4717291481049962,
+        "targets": 14591,
+        "stories": 128
+      },
+      "validation": {
+        "loss": 2.2346127324383036,
+        "perplexity": 9.342862963743576,
+        "accuracy": 0.4914907616524105,
+        "targets": 56233,
+        "stories": 500
+      }
+    }
+  ],
+  "test": {
+    "initial": {
+      "loss": 8.3502013147312,
+      "perplexity": 4231.032426555358,
+      "accuracy": 0.0002642426804777508,
+      "targets": 56766,
+      "stories": 500
+    },
+    "trained": {
+      "loss": 2.3006706886948725,
+      "perplexity": 9.980874270039326,
+      "accuracy": 0.4821195786210055,
+      "targets": 56766,
+      "stories": 500
+    },
+    "unigram": {
+      "loss": 5.5576302672101745,
+      "perplexity": 259.20785458715574,
+      "accuracy": 0.08140435814857483,
+      "targets": 56766
+    },
+    "bigram": {
+      "loss": 4.039585635029238,
+      "perplexity": 56.80280083741421,
+      "accuracy": 0.2702321708202362,
+      "targets": 56766
+    }
+  },
+  "example": {
+    "before": {
+      "first_target": "spot",
+      "first_target_probability": 0.0002464736462570727,
+      "eos_target_probability": 0.00023191378568299115,
+      "input_length": 83
+    },
+    "after": {
+      "first_target": "spot",
+      "first_target_probability": 6.280785601120442e-05,
+      "eos_target_probability": 0.7285392880439758,
+      "input_length": 83
+    }
+  },
+  "checkpoint_reload_checked": true
+}

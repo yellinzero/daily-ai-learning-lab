@@ -13,3 +13,14 @@ gates/phase-03-char-rnn/results/*
 
 # Phase 3 本地实验配置；默认示例保存在 config_example.py。
 /gates/phase-03-char-rnn/config.py
+
+# Day 83/84：语料和运行结果默认忽略，只保留参考实验的记录、报告及图表。
+/days/day-083-transformer-training/data/input.txt
+/days/day-083-transformer-training/data/tinystories/
+/days/day-083-transformer-training/results/**
+!/days/day-083-transformer-training/results/tinystories-reference/
+!/days/day-083-transformer-training/results/tinystories-reference/*.json
+!/days/day-083-transformer-training/results/tinystories-reference/*.md
+!/days/day-083-transformer-training/results/tinystories-reference/REPORT.html
+!/days/day-083-transformer-training/results/tinystories-reference/figures/
+!/days/day-083-transformer-training/results/tinystories-reference/figures/*.png

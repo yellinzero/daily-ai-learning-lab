@@ -1,0 +1,47 @@
+[
+  {
+    "prompt": "once upon a time, there was a little girl named lily.",
+    "method": "greedy",
+    "continuation_sha256": "6a7d34ed598b1d9a63ce5f18b595dae95b51cca5b55f88ccaa981d3859b608f4",
+    "observations": [
+      {
+        "quote": "she loved to play outside in the sun.",
+        "comment": "这句能接着 Lily 的介绍继续描述她，说明模型已经能写出常见的完整英语句子。"
+      },
+      {
+        "quote": "the dog was scared and didn't want to play.",
+        "comment": "后文写到 Lily 和狗开始玩，但没有交代狗为什么改变了不想玩的态度；句子能连接起来，不代表事件原因已经解释清楚。"
+      }
+    ]
+  },
+  {
+    "prompt": "one day, tom found a small dog.",
+    "method": "greedy",
+    "continuation_sha256": "e524015dafd5de2daa39e7246001dd05da9a6d252d6b406ed67a866ebd84c434",
+    "observations": [
+      {
+        "quote": "i can i play with you?",
+        "comment": "这里重复了 i，疑问句的结构也不自然。选择完整单词，并不能保证句子语法正确。"
+      },
+      {
+        "quote": "tom and tom played together every day.",
+        "comment": "前文讲的是 Tom 和狗，结尾却变成两个 Tom。角色之间的关系没有保持一致。"
+      }
+    ]
+  },
+  {
+    "prompt": "a little rabbit was hungry.",
+    "method": "greedy",
+    "continuation_sha256": "01c26cc072fde4dc170d424d83e5aec019ff491eb254b6a0fe5032e46c3e293b",
+    "observations": [
+      {
+        "quote": "the tree was very hungry.",
+        "comment": "开头是兔子饿了，续写却把饥饿的主体改成树，又没有交代这个变化。需要结合上下文检查主体是否一致。"
+      },
+      {
+        "quote": "the tree was hungry. he saw a tree. the tree was hungry.",
+        "comment": "这段反复使用相同句式，情节没有相应推进。它因新增数量上限停止，而不是选出 EOS；这次前文长度没有超过模型上限，因此不能归因于截掉了早期内容。"
+      }
+    ]
+  }
+]
