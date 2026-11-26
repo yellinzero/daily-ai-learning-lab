@@ -2,7 +2,13 @@
 
 这是《每天学一点 AI 知识》系列的配套仓库，面向从零开始学习 AI 和大模型的读者。
 
-该仓库不包含课程文章，仅提供相关的配套代码、阶段练习和参考答案。如需阅读课程文章，请通过下方入口查看。
+该仓库提供配套代码、阶段练习、参考答案与互动演示。课程文章通过下方入口阅读。
+
+## 互动演示
+
+[打开互动学习网站](https://daily-ai-learning.funiqlab.com/) · [Day 76：位置编码](https://daily-ai-learning.funiqlab.com/day-76/position-encoding/) · [Day 77：RoPE](https://daily-ai-learning.funiqlab.com/day-77/rope/)
+
+网页源码位于 [`web/`](web/)，使用 React、TypeScript、Vite 和 Tailwind CSS，部署到 Cloudflare Pages。开发、检查和发布方法见 [web/README.md](web/README.md)。
 
 ## 在哪里阅读课程
 
@@ -86,6 +92,8 @@
 |---|---|
 | Day 49 · L1、L2 正则化案例源码 | [查看代码](days/day-049-l1-l2-weight-decay) |
 | Day 72 · 单头注意力的矩阵与批量计算 | [查看代码](days/day-072-single-head-attention-batch) |
+| Day 76 · 位置编码互动演示 | [查看代码](web/src/lessons/day-076-position-encoding) |
+| Day 77 · RoPE 互动演示 | [查看代码](web/src/lessons/day-077-rope) |
 | Day 83/84 · 小型 Transformer 的训练、验证、保存与生成 | [代码与运行说明](days/day-083-transformer-training) · [带图报告](days/day-083-transformer-training/results/tinystories-reference/REPORT.md) |
 | Phase 1 Gate · Softmax、Cross-Entropy 与数值梯度检查 | [查看代码](gates/phase-01-softmax-gradient-check) |
 | Phase 2 Gate · NumPy 两层 MLP 与完整训练闭环 | [查看练习](gates/phase-02-numpy-mlp) |
@@ -129,11 +137,13 @@ daily-ai-learning-lab/
 ├── pyproject.toml     # Python 版本和工具库配置
 ├── uv.lock            # 锁定实际使用的工具库版本
 ├── days/              # 单篇课程的完整示例代码
-└── gates/             # 每个学习阶段结束后的综合练习
+├── gates/             # 每个学习阶段结束后的综合练习
+└── web/               # 互动演示网站
 ```
 
 - `days/` 保存单篇课程的配套代码。
 - `gates/` 保存阶段综合练习、检查方法和参考答案。
+- `web/` 保存按课程组织的动画、数值演示与网站入口。
 
 ## 关于参考答案
 
