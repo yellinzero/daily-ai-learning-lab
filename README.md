@@ -95,6 +95,8 @@
 | Day 76 · 位置编码互动演示 | [查看代码](web/src/lessons/day-076-position-encoding) |
 | Day 77 · RoPE 互动演示 | [查看代码](web/src/lessons/day-077-rope) |
 | Day 83/84 · 小型 Transformer 的训练、验证、保存与生成 | [代码与运行说明](days/day-083-transformer-training) · [带图报告](days/day-083-transformer-training/results/tinystories-reference/REPORT.md) |
+| Day 98 · TinyStories 单进程与 DDP 对照 | [代码与运行说明](days/day-098-data-parallel) · [带图实测报告](days/day-098-data-parallel/results/reference/REPORT.md) |
+| Day 99 · TinyStories 梯度累积与整批更新 | [代码与运行说明](days/day-099-gradient-accumulation) · [首步实测记录](days/day-099-gradient-accumulation/reference.json) |
 | Phase 1 Gate · Softmax、Cross-Entropy 与数值梯度检查 | [查看代码](gates/phase-01-softmax-gradient-check) |
 | Phase 2 Gate · NumPy 两层 MLP 与完整训练闭环 | [查看练习](gates/phase-02-numpy-mlp) |
 | Phase 3 Gate · 字符级 RNN、LSTM 与长序列对照实验 | [查看练习](gates/phase-03-char-rnn) |

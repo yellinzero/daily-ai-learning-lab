@@ -29,4 +29,5 @@ gates/phase-03-char-rnn/results/*
 !/days/day-083-transformer-training/results/tinystories-reference/REPORT.html
 !/days/day-083-transformer-training/results/tinystories-reference/figures/
 !/days/day-083-transformer-training/results/tinystories-reference/figures/*.png
+/days/day-098-data-parallel/results/local/
 .impeccable/

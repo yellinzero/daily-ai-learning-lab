@@ -1,0 +1,462 @@
+{
+  "environment": {
+    "hardware": "Apple M5",
+    "platform": "Darwin arm64",
+    "torch": "2.15.0",
+    "device": "cpu",
+    "accelerator": null
+  },
+  "data": {
+    "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+    "files": {
+      "train.jsonl": {
+        "stories": 50000,
+        "bytes": 26492250,
+        "sha256": "1ee36e21008d42a5cec9e92fc6e07289aad4c99392929f843f2a13a35774acd8"
+      },
+      "validation.jsonl": {
+        "stories": 500,
+        "bytes": 262213,
+        "sha256": "7c896da96f95be486200e7403a1ee8115e3011ab6d0500a42d0a959319a7e21f"
+      },
+      "test.jsonl": {
+        "stories": 500,
+        "bytes": 264975,
+        "sha256": "9208799867136f80c6fca99b37c0d864dc097ea8afb7ab56ee35b3419d5106c0"
+      }
+    },
+    "story_order_sha256": "0134193e166fee822b752423b786a3606f5edcc488822328770afd09f950ab12"
+  },
+  "config": {
+    "model": {
+      "vocab_size": 4096,
+      "context": 128,
+      "d_model": 128,
+      "n_heads": 4,
+      "n_layers": 3,
+      "d_ff": 512
+    },
+    "parameters": 1135744,
+    "seed": 83,
+    "global_batch_size": 16,
+    "warmup_steps": 6,
+    "measured_steps": 36,
+    "learning_rate": 0.001
+  },
+  "run": {
+    "processes": 2,
+    "threads_per_process": 2,
+    "backend": "gloo",
+    "seconds": 1.8425079999724403,
+    "targets": 64797,
+    "input_positions": 73456,
+    "tokens_per_second": 35167.825594770395,
+    "training_loss": 5.9029539037542245,
+    "max_replica_error": 0.0
+  },
+  "first_step": {
+    "loss": 8.348283817439462,
+    "baseline_loss": 8.348283767700195,
+    "max_gradient_error": 1.9371509552001953e-07,
+    "max_parameter_error": 1.8991529941558838e-05,
+    "gradient_tolerance": {
+      "rtol": 0.0001,
+      "atol": 2e-06
+    },
+    "parameter_tolerance": {
+      "rtol": 0.0,
+      "atol": 5e-05
+    },
+    "ranks": [
+      {
+        "story_ids": [
+          44555,
+          42260,
+          32314,
+          25029,
+          20817,
+          33594,
+          38783,
+          11146
+        ],
+        "targets": 927,
+        "loss_sum": 7743.2646484375,
+        "trace": {
+          "weight_token_id": 24,
+          "weight_before": 0.02144232951104641,
+          "collate_shape": [
+            8,
+            127
+          ],
+          "input_ids": [
+            1,
+            24,
+            30,
+            8,
+            22,
+            7
+          ],
+          "target_ids": [
+            24,
+            30,
+            8,
+            22,
+            7,
+            21
+          ],
+          "padding": 89,
+          "input_shape": [
+            8,
+            127
+          ],
+          "score_shape": [
+            8,
+            127,
+            4096
+          ],
+          "target_id": 24,
+          "prediction_id": 1875,
+          "target_probability": 0.00028226865106262267,
+          "target_loss": 8.172651290893555,
+          "synced_gradient": 0.0029885675758123398,
+          "global_targets": 1879,
+          "backward_loss": 8.241899490356445,
+          "gradient_norm": 2.472926378250122,
+          "clipped_gradient": 0.0012085140915587544,
+          "weight_after": 0.02044212445616722,
+          "local_gradient": 0.006809825077652931,
+          "rank": 0,
+          "local_rank": 0,
+          "device": "cpu",
+          "weight_token": "once",
+          "target_token": "once",
+          "prediction_token": "flame",
+          "input_tokens": [
+            "<bos>",
+            "once",
+            "upon",
+            "a",
+            "time",
+            ","
+          ],
+          "target_tokens": [
+            "once",
+            "upon",
+            "a",
+            "time",
+            ",",
+            "there"
+          ]
+        }
+      },
+      {
+        "story_ids": [
+          25394,
+          37356,
+          45525,
+          12966,
+          6887,
+          2864,
+          44996,
+          5834
+        ],
+        "targets": 952,
+        "loss_sum": 7943.16064453125,
+        "trace": {
+          "weight_token_id": 24,
+          "weight_before": 0.02144232951104641,
+          "collate_shape": [
+            8,
+            127
+          ],
+          "input_ids": [
+            1,
+            24,
+            30,
+            8,
+            22,
+            7
+          ],
+          "target_ids": [
+            24,
+            30,
+            8,
+            22,
+            7,
+            21
+          ],
+          "padding": 64,
+          "input_shape": [
+            8,
+            127
+          ],
+          "score_shape": [
+            8,
+            127,
+            4096
+          ],
+          "target_id": 24,
+          "prediction_id": 1875,
+          "target_probability": 0.00028226865106262267,
+          "target_loss": 8.172651290893555,
+          "synced_gradient": 0.0029885675758123398,
+          "global_targets": 1879,
+          "backward_loss": 8.454668045043945,
+          "gradient_norm": 2.472926378250122,
+          "clipped_gradient": 0.0012085140915587544,
+          "weight_after": 0.02044212445616722,
+          "local_gradient": -0.000832689693197608,
+          "rank": 1,
+          "local_rank": 1,
+          "device": "cpu",
+          "weight_token": "once",
+          "target_token": "once",
+          "prediction_token": "flame",
+          "input_tokens": [
+            "<bos>",
+            "once",
+            "upon",
+            "a",
+            "time",
+            ","
+          ],
+          "target_tokens": [
+            "once",
+            "upon",
+            "a",
+            "time",
+            ",",
+            "there"
+          ]
+        }
+      }
+    ]
+  },
+  "validation": {
+    "loss": 5.035970918954117,
+    "perplexity": 153.84889492804507,
+    "accuracy": 0.21489161168708765,
+    "targets": 56233,
+    "stories": 500
+  },
+  "diagnostic": true,
+  "initial_validation": {
+    "loss": 8.349915001221202,
+    "perplexity": 4229.821198214191,
+    "accuracy": 0.0004801451105222912,
+    "targets": 56233,
+    "stories": 500
+  },
+  "training_history": [
+    {
+      "step": 1,
+      "loss_sum": 15686.42529296875,
+      "targets": 1879
+    },
+    {
+      "step": 2,
+      "loss_sum": 14314.853515625,
+      "targets": 1766
+    },
+    {
+      "step": 3,
+      "loss_sum": 14661.90771484375,
+      "targets": 1852
+    },
+    {
+      "step": 4,
+      "loss_sum": 13697.83935546875,
+      "targets": 1763
+    },
+    {
+      "step": 5,
+      "loss_sum": 13942.9521484375,
+      "targets": 1820
+    },
+    {
+      "step": 6,
+      "loss_sum": 12756.421875,
+      "targets": 1697
+    },
+    {
+      "step": 7,
+      "loss_sum": 13585.314453125,
+      "targets": 1836
+    },
+    {
+      "step": 8,
+      "loss_sum": 12674.91455078125,
+      "targets": 1744
+    },
+    {
+      "step": 9,
+      "loss_sum": 13004.091796875,
+      "targets": 1815
+    },
+    {
+      "step": 10,
+      "loss_sum": 12305.31005859375,
+      "targets": 1761
+    },
+    {
+      "step": 11,
+      "loss_sum": 11705.85986328125,
+      "targets": 1700
+    },
+    {
+      "step": 12,
+      "loss_sum": 12609.6298828125,
+      "targets": 1863
+    },
+    {
+      "step": 13,
+      "loss_sum": 11692.7900390625,
+      "targets": 1749
+    },
+    {
+      "step": 14,
+      "loss_sum": 11877.25830078125,
+      "targets": 1823
+    },
+    {
+      "step": 15,
+      "loss_sum": 11273.357421875,
+      "targets": 1748
+    },
+    {
+      "step": 16,
+      "loss_sum": 11578.58544921875,
+      "targets": 1822
+    },
+    {
+      "step": 17,
+      "loss_sum": 11586.7294921875,
+      "targets": 1856
+    },
+    {
+      "step": 18,
+      "loss_sum": 11094.5478515625,
+      "targets": 1783
+    },
+    {
+      "step": 19,
+      "loss_sum": 10530.8466796875,
+      "targets": 1747
+    },
+    {
+      "step": 20,
+      "loss_sum": 11248.3564453125,
+      "targets": 1883
+    },
+    {
+      "step": 21,
+      "loss_sum": 11189.78759765625,
+      "targets": 1855
+    },
+    {
+      "step": 22,
+      "loss_sum": 10600.53369140625,
+      "targets": 1824
+    },
+    {
+      "step": 23,
+      "loss_sum": 10497.49267578125,
+      "targets": 1802
+    },
+    {
+      "step": 24,
+      "loss_sum": 10395.8759765625,
+      "targets": 1801
+    },
+    {
+      "step": 25,
+      "loss_sum": 10482.52197265625,
+      "targets": 1851
+    },
+    {
+      "step": 26,
+      "loss_sum": 10749.791015625,
+      "targets": 1874
+    },
+    {
+      "step": 27,
+      "loss_sum": 9943.951171875,
+      "targets": 1771
+    },
+    {
+      "step": 28,
+      "loss_sum": 9602.794921875,
+      "targets": 1725
+    },
+    {
+      "step": 29,
+      "loss_sum": 9169.0712890625,
+      "targets": 1698
+    },
+    {
+      "step": 30,
+      "loss_sum": 9668.548828125,
+      "targets": 1766
+    },
+    {
+      "step": 31,
+      "loss_sum": 9432.3984375,
+      "targets": 1754
+    },
+    {
+      "step": 32,
+      "loss_sum": 10494.09375,
+      "targets": 1899
+    },
+    {
+      "step": 33,
+      "loss_sum": 10008.5986328125,
+      "targets": 1888
+    },
+    {
+      "step": 34,
+      "loss_sum": 9666.1796875,
+      "targets": 1826
+    },
+    {
+      "step": 35,
+      "loss_sum": 8428.41015625,
+      "targets": 1613
+    },
+    {
+      "step": 36,
+      "loss_sum": 9191.3251953125,
+      "targets": 1763
+    },
+    {
+      "step": 37,
+      "loss_sum": 9433.2314453125,
+      "targets": 1866
+    },
+    {
+      "step": 38,
+      "loss_sum": 9766.2880859375,
+      "targets": 1847
+    },
+    {
+      "step": 39,
+      "loss_sum": 9296.35400390625,
+      "targets": 1802
+    },
+    {
+      "step": 40,
+      "loss_sum": 9136.9716796875,
+      "targets": 1793
+    },
+    {
+      "step": 41,
+      "loss_sum": 9326.02978515625,
+      "targets": 1824
+    },
+    {
+      "step": 42,
+      "loss_sum": 9245.86181640625,
+      "targets": 1825
+    }
+  ]
+}
